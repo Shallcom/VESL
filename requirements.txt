@@ -1,0 +1,17 @@
+# Environment used by the Qwen3.5-9B implementation (Python 3.10, Linux).
+# Install the matched CUDA build of torch and torchvision first.
+torch==2.5.1
+torchvision==0.20.1
+transformers==5.12.1
+accelerate==1.14.0
+safetensors==0.8.0
+tokenizers==0.22.2
+numpy==2.2.6
+Pillow==12.2.0
+opencv-python==4.13.0.92
+decord==0.6.0
+scikit-learn==1.7.2
+lm-format-enforcer==0.11.3
+interegular==0.3.3
+pydantic==2.13.4
+packaging==26.0
